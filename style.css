@@ -1,0 +1,22 @@
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #1e1e24; color: #fff; padding: 20px; text-align: center; }
+.container { max-width: 700px; margin: 0 auto; background-color: #2b2b36; padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.5); }
+h1 { color: #4db8ff; }
+#mriPreview { max-width: 200px; max-height: 200px; margin: 20px auto; display: none; border-radius: 8px; border: 2px solid #4db8ff; }
+.btn { background-color: #4db8ff; color: #000; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; margin-top: 10px; }
+.btn:hover { background-color: #3aa3e3; }
+.loader { display: none; margin: 10px auto; border: 4px solid #f3f3f3; border-top: 4px solid #4db8ff; border-radius: 50%; width: 30px; height: 30px; animation: spin 1s linear infinite; }
+@keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+
+/* Estilos para Paso 7: Barras de probabilidad */
+#resultado { margin-top: 20px; font-size: 1.2em; font-weight: bold; }
+.bar-container { background-color: #444; border-radius: 10px; margin-bottom: 15px; height: 20px; width: 100%; overflow: hidden; text-align: left;}
+.bar-fill { background-color: #4db8ff; height: 100%; border-radius: 10px; transition: width 0.5s ease-in-out; }
+.bar-label { text-align: left; font-size: 0.9em; margin-bottom: 5px; }
+
+/* Estilos para Paso 8: Evaluación del Modelo */
+.evaluacion-panel { margin-top: 40px; padding-top: 20px; border-top: 2px solid #444; display: none; }
+table { width: 100%; border-collapse: collapse; margin-top: 15px; font-size: 0.9em; }
+th, td { border: 1px solid #555; padding: 8px; text-align: center; }
+th { background-color: #3aa3e3; color: #000; }
+.matriz-cell { background-color: #333; }
+.matriz-diagonal { background-color: #2e7d32; font-weight: bold; }
